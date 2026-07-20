@@ -1,0 +1,18 @@
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="b-terumbu-karang" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00587A"/>
+      <stop offset="100%" stop-color="#4682B4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#b-terumbu-karang)"/>
+  <circle cx="520" cy="70" r="120" fill="#FFFFFF" opacity="0.06"/>
+  <circle cx="60" cy="340" r="140" fill="#FFFFFF" opacity="0.06"/>
+  <g transform="translate(300,200)">
+    <g fill="#FFFFFF">
+      <path d="M -20 90 L -20 10 C -60 10 -70 -40 -40 -60 C -30 -30 -20 -20 -10 -30 C -15 -60 5 -85 30 -85 C 20 -55 25 -35 40 -40 C 60 -55 85 -35 80 -5 C 50 -10 40 5 55 20 C 30 25 20 45 25 90 Z"/>
+      <circle cx="-45" cy="-40" r="6" opacity="0.7"/>
+      <circle cx="35" cy="-70" r="6" opacity="0.7"/>
+      <circle cx="65" cy="-8" r="6" opacity="0.7"/>
+    </g></g>
+</svg>

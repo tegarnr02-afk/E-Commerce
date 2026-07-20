@@ -1,0 +1,18 @@
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="b-iot-rumput-laut" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4682B4"/>
+      <stop offset="100%" stop-color="#00587A"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#b-iot-rumput-laut)"/>
+  <circle cx="520" cy="70" r="120" fill="#FFFFFF" opacity="0.06"/>
+  <circle cx="60" cy="340" r="140" fill="#FFFFFF" opacity="0.06"/>
+  <g transform="translate(300,200)">
+    <g fill="#FFFFFF">
+      <circle cx="0" cy="-20" r="34"/>
+      <circle cx="0" cy="-20" r="34" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.5" transform="scale(1.7)"/>
+      <circle cx="0" cy="-20" r="34" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.3" transform="scale(2.4)"/>
+    </g>
+    <path d="M -100 90 Q -60 60 -20 90 T 60 90 T 140 90" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.55" transform="translate(-20,0)"/></g>
+</svg>

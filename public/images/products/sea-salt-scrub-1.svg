@@ -1,0 +1,29 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="p-sea-salt-scrub-0" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8E7CC3"/>
+      <stop offset="100%" stop-color="#4682B4"/>
+    </linearGradient>
+    <radialGradient id="p-sea-salt-scrub-0-glow" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#p-sea-salt-scrub-0)"/>
+  <rect width="400" height="400" rx="28" fill="url(#p-sea-salt-scrub-0-glow)"/>
+  <circle cx="340" cy="60" r="90" fill="#FFFFFF" opacity="0.06"/>
+  <circle cx="40" cy="360" r="110" fill="#FFFFFF" opacity="0.06"/>
+  <g transform="translate(200,175)">
+    
+    <g fill="#FFFFFF">
+      <path d="M -55 -10 C -55 -55 -10 -95 -10 -95 C -10 -95 35 -55 35 -10 C 35 25 5 50 -10 50 C -25 50 -55 25 -55 -10 Z" transform="translate(-25,-10) scale(0.9)"/>
+      <g transform="translate(45,35)">
+        <circle r="4" cy="-10"/>
+        <circle r="4" cx="14" cy="4"/>
+        <circle r="4" cx="-12" cy="10"/>
+        <circle r="4" cy="20"/>
+        <circle r="4" cx="20" cy="-6"/>
+      </g>
+    </g>
+  </g>
+</svg>
