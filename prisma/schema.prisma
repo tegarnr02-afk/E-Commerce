@@ -1,0 +1,63 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        Int         @id @default(autoincrement())
+  username  String      @unique
+  password  String
+  nama      String?
+  email     String?
+  role      String      @default("user") // "user" | "admin"
+  createdAt DateTime    @default(now())
+  transaksi Transaksi[]
+}
+
+model Produk {
+  id        Int      @id @default(autoincrement())
+  nama      String
+  deskripsi String
+  harga     Int
+  hargaAsli Int?
+  gambar    String
+  stok      Int      @default(0)
+  rating    Float    @default(4.5)
+  terjual   Int      @default(0)
+  unggulan  Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model Transaksi {
+  id        Int      @id @default(autoincrement())
+  userId    Int?
+  user      User?    @relation(fields: [userId], references: [id])
+  nama      String
+  alamat    String
+  metode    String
+  produk    String
+  total     Int
+  status    String   @default("Diproses")
+  createdAt DateTime @default(now())
+}
+
+model Langganan {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique
+  createdAt DateTime @default(now())
+}
+
+model PesanKontak {
+  id           Int      @id @default(autoincrement())
+  namaDepan    String
+  namaBelakang String
+  email        String
+  telepon      String
+  subjek       String
+  pesan        String
+  createdAt    DateTime @default(now())
+}
